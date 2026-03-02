@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Bài 6: In hình trái tim</title>
+</head>
+<body>
+
+<script>
+
+    for (let i = 1; i <= 6; i++) {
+        for (let j = 1; j <= 7; j++) {
+            if (i == 1) {
+                if (j == 1 || j == 4 || j == 7) document.write("&nbsp;&nbsp;");
+                else document.write("*");
+            }
+            else if (i <= 3) {
+                document.write("*");
+            }
+            else if (i == 4) {
+                if (j == 1 || j == 7) document.write("&nbsp;&nbsp;");
+                else document.write("*");
+            }
+            else if (i == 5) {
+                if (j <= 2 || j >= 6) document.write("&nbsp;&nbsp;");
+                else document.write("*");
+            }
+            else if (i == 6) {
+                if (j <= 3 || j >= 5) document.write("&nbsp;&nbsp;");
+                else document.write("*");
+            }
+        }
+        document.write("<br>");
+    }
+
+</script>
+
+
+</body>
+</html>

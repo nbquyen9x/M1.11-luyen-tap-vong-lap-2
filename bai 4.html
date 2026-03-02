@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Bài 4: In hình chữ nhật</title>
+</head>
+<body>
+
+<script>
+
+  let chieuDai = 20;
+  let chieuRong = 5;
+
+  for (let i = 1; i <= chieuRong; i++) {
+    for (let j = 1; j <= chieuDai; j++) {
+
+      if (i === 1 || i === chieuRong || j === 1 || j === chieuDai) {
+        document.write("*");
+      } else {
+
+        document.write("&nbsp;&nbsp;");
+      }
+    }
+
+    document.write("<br>");
+  }
+
+</script>
+
+
+</body>
+</html>
